@@ -39,10 +39,10 @@ todo valor é um número inteiro de centavos, nunca um float.
 |---|---|
 | O plano do agente e o meu "go" | ![plano](01-plano-e-go.png) |
 | Os agentes e o CLAUDE.md com a regra do dinheiro | ![agentes](02-agentes-e-claude-md.png) |
-| O defeito: recibo $10.59, dashboard $10.58 | ![bug](03-recibo-vs-dashboard.png) |
-| O teste de regressão, vermelho e depois verde | ![teste](04-teste-vermelho-e-verde.png) |
-| O dashboard no ar com $10.59 depois do deploy | ![no ar](05-dashboard-no-ar.png) |
-| O pull request com merge e o histórico | ![pr](06-pr-e-historico.png) |
+| O defeito: recibo $10.59, dashboard $10.58 | ![bug](03-o-bug.png) |
+| O teste de regressão, vermelho e depois verde | ![teste](04-teste-errado.png) |
+| O dashboard no ar com $10.59 depois do deploy | ![no ar](05-teste-correto.png) |
+| O pull request com merge e o histórico | ![pr](06-pull-merged.png) |
 
 ## Como funciona
 1. Reproduzir o defeito com o carrinho exato numa cópia do app.
